@@ -1,0 +1,17 @@
+
+{
+    "name": "prime-checker",
+    "version": "1.0.0",
+    "description": "A simple Node.js module for checking prime numbers.",
+    "main": "index.js",
+    "type": "commonjs",
+    "keywords": [
+        "prime",
+        "prime-number",
+        "checker",
+        "mathematics",
+        "nodejs"
+    ],
+    "author": "Chester Mikhail Palad",
+    "license": "MIT"
+}
